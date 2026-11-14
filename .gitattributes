@@ -1,0 +1,7 @@
+# Byte-exact capture repo: never convert line endings.
+# This machine's SYSTEM-level gitconfig sets core.autocrlf=true (Trap 1 of the lane skill).
+# Measured 2026-11-14 (run67): this artifact is PURE LF (0 CR / 72 LF), and a plain `git clone`
+# WITHOUT this file inflates it by exactly 72 bytes - so the guard here is LOAD-BEARING,
+# not preventative. `* -text` makes byte-exactness unconditional: it survives any git config
+# and any future edit to the file's line endings.
+* -text
