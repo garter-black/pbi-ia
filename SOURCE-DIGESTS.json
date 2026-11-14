@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "project": "pbi-ia",
+  "artifact": "index.html",
+  "dist_name": "index.html",
+  "class": "CAPTURE-ONLY",
+  "class_note": "Captured production bytes; no authored source exists for this page (SOURCE-OF-TRUTH-PLAN.md section 2 criterion 1 fails). This manifest pins the capture and detects drift. It is not evidence of regeneration from source.",
+  "bytes": 5121,
+  "sha256": "dbe0036ace1c0d062aaeb0858b7820b66d1ae9d3ff9aeeeba727266b7df173ce",
+  "cr_bytes": 0,
+  "lf_bytes": 72,
+  "captured_from": "https://pbi-ia.pages.dev/",
+  "capture_verified_utc": "2026-11-14T11:50Z",
+  "sanitised": false,
+  "sanitisation_note": "pages.dev origin is byte-identical. This is a PITCH BLACK surface: it correctly carries Cognitive Intelligence Services Pty Ltd ABN 42 689 181 208 and must never be 'corrected' to Butterfly Kingdom (lane trap 12).",
+  "verified_equal": {
+    "working_tree": true,
+    "git_blob": true,
+    "live_pages_dev": true
+  },
+  "host_note": "pages.dev origin is the recorded source of truth. Only the origin root was re-measured in this increment; any custom-host response is not the pin.",
+  "eol_note": "PURE LF: 0 CR bytes, 72 LF bytes. Byte-exactness depends on .gitattributes (* -text); without it a plain clone inflates by exactly 72 bytes.",
+  "network_verifier": "verify.py if present (live byte comparison); build.py is the offline equivalent.",
+  "decision_record": "D:/HecateGithub/PBIWebsites/decisions/pbi-ia.md"
+}
